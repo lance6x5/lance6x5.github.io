@@ -19,11 +19,16 @@ Plain static HTML, CSS and JS. There's no build step and no dependencies.
 | `icons/` | One SVG mark per app |
 | `404.html` | Not-found page linking back home |
 
+## Feedback & ideas
+
+The homepage has a **Feedback & ideas** section. Bug and feature links go to the chosen app's own repo; "Suggest a new app" uses the [New app idea](https://github.com/lance6x5/lance6x5.github.io/issues/new?template=app_idea.yml) form here; questions go to [Discussions](https://github.com/lance6x5/lance6x5.github.io/discussions). See [CONTRIBUTING.md](CONTRIBUTING.md) for the triage flow.
+
 ## Adding an app
 
 1. Copy the app's logo mark into `icons/<brand>.svg`.
 2. Add an entry to `APPS` in `apps.js` with `id` (repo name), `name`, `icon`, `color`, `cat`, `tagline` and `blurb`.
-3. Bump `SITE.version` in `apps.js`, add a `CHANGELOG.md` entry, commit and push. GitHub Pages publishes `main` automatically.
+3. Add the app to the "Which app?" dropdowns in `.github/ISSUE_TEMPLATE/bug_report.yml` and `feature_request.yml`.
+4. Bump `SITE.version` in `apps.js` and the `?v=` query on the asset links in `index.html`, add a `CHANGELOG.md` entry, commit and push. GitHub Pages publishes `main` automatically.
 
 ## Local preview
 

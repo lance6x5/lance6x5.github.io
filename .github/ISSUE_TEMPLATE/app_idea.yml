@@ -1,0 +1,41 @@
+name: New app idea
+description: Suggest a new Silverlight DevTech app you'd like to exist.
+title: "[Idea]: "
+labels: ["idea", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Our apps run entirely in the browser, need no account, and keep data on your device. Ideas that fit that style are the easiest to build.
+        Please don't include personal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would the app solve?
+      description: Who is it for, and what do they struggle with today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the app do?
+      description: The main features, in a few bullet points.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Work, Home, Family, Learn, AI, Tools, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything similar you use today?
+      description: Other apps or workarounds, and what's missing from them.
+  - type: dropdown
+    id: would_use
+    attributes:
+      label: How often would you use it?
+      options: [Every day, Every week, Every month, A few times a year, Once]

@@ -27,6 +27,22 @@
   nav.addEventListener('click', (e) => { if (e.target.matches('button')) render(e.target.textContent); });
   render('All');
 
+  // --- Feedback: point bug / feature links at the chosen app's own repo ------
+  const HOME = { id: 'lance6x5.github.io', name: 'Homepage / not sure' };
+  const sel = document.getElementById('fb-app');
+  sel.innerHTML = [HOME, ...APPS].map((a) => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
+  function updateFeedback() {
+    const repo = `https://github.com/${SITE.owner}/${sel.value}/issues/new`;
+    const name = sel.options[sel.selectedIndex].text;
+    const bug = document.getElementById('fb-bug'), feat = document.getElementById('fb-feature');
+    bug.href = `${repo}?template=bug_report.yml&title=${encodeURIComponent('[Bug]: ')}`;
+    feat.href = `${repo}?template=feature_request.yml&title=${encodeURIComponent('[Feature]: ')}`;
+    bug.setAttribute('aria-label', `Report a bug in ${name} (opens GitHub)`);
+    feat.setAttribute('aria-label', `Request a feature for ${name} (opens GitHub)`);
+  }
+  sel.addEventListener('change', updateFeedback);
+  updateFeedback();
+
   // --- Starfield: twinkling stars with gentle scroll parallax ----------------
   const cv = document.getElementById('sky');
   const ctx = cv.getContext('2d');

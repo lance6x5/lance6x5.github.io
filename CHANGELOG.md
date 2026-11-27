@@ -4,6 +4,14 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-27
+
+### Added
+- "Feedback & ideas" section: report a bug or request a feature (routed to the chosen app's own repo), suggest a new app, or ask a question. Linked from the hero.
+- Issue forms on this repo: New app idea, plus bug and feature forms with a "Which app?" dropdown for when people aren't sure where to post.
+- GitHub Discussions (Q&A, Ideas) and labels: idea, question, bug, enhancement, triage.
+- CONTRIBUTING.md with where-to-post guide and triage flow.
+
 ## [1.1.1] - 2026-11-27
 
 ### Fixed
@@ -31,7 +39,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.0...v1.0.1

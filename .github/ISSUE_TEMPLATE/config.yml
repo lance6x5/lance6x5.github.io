@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/lance6x5/lance6x5.github.io/discussions/categories/q-a
+    about: Questions about using any Silverlight DevTech app.
+  - name: Chat about ideas
+    url: https://github.com/lance6x5/lance6x5.github.io/discussions/categories/ideas
+    about: Early, half-formed ideas are welcome here before they become an issue.
