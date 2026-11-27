@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.4.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.5.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -31,6 +31,9 @@ window.APPS = [
   { id: 'orbit-sim', name: 'Gravitas', icon: 'gravitas', color: '#6d5dfc', cat: 'Learn',
     tagline: 'A gravity sandbox where every body attracts.',
     blurb: 'Fling planets, build orbits and learn how N-body physics simulations work, with the maths explained.' },
+  { id: 'private-file-toolkit', name: 'Fileward', icon: 'fileward', color: '#be123c', cat: 'Tools',
+    tagline: 'Your files stay yours.',
+    blurb: 'Merge, split, reorder and truly redact PDFs; compress, convert and resize images; HEIC to JPG; strip photo metadata. All on your device, never uploaded.' },
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },

@@ -18,6 +18,7 @@ Plain static HTML, CSS and JS. There's no build step and no dependencies.
 | `apps.js` | **The app catalogue.** Add an entry here to list a new app |
 | `icons/` | One SVG mark per app |
 | `404.html` | Not-found page linking back home |
+| `robots.txt`, `sitemap.xml` | Search-engine files for the whole domain (project sites can't serve their own `robots.txt`); `robots.txt` also points to Fileward's per-tool sitemap |
 
 ## Feedback & ideas
 
@@ -27,7 +28,7 @@ The homepage has a **Feedback & ideas** section. Bug and feature links go to the
 
 1. Copy the app's logo mark into `icons/<brand>.svg`.
 2. Add an entry to `APPS` in `apps.js` with `id` (repo name), `name`, `icon`, `color`, `cat`, `tagline` and `blurb`.
-3. Add the app to the "Which app?" dropdowns in `.github/ISSUE_TEMPLATE/bug_report.yml` and `feature_request.yml`.
+3. Add its URL to `sitemap.xml`, and add the app to the "Which app?" dropdowns in `.github/ISSUE_TEMPLATE/bug_report.yml` and `feature_request.yml`.
 4. Bump `SITE.version` in `apps.js` and the `?v=` query on the asset links in `index.html`, add a `CHANGELOG.md` entry, commit and push. GitHub Pages publishes `main` automatically.
 
 ## Local preview
@@ -48,7 +49,7 @@ Free for personal, educational, research, nonprofit and other noncommercial use 
 
 ## Trademarks
 
-Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Yearglow, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
+Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Fileward, Yearglow, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
 
 **Lazarus7** is listed here too but keeps its own [MIT License](https://github.com/lance6x5/Lazarus7/blob/main/LICENSE) (© 2026 lance6x5). Its card icon in `icons/lazarus7.svg` is a crop of its MIT-licensed logo. Lazarus7 is not affiliated with HP Inc.
 
