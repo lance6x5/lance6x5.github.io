@@ -1,0 +1,46 @@
+<p align="center"><img src="silverlight-mark.svg" width="72" alt="Silverlight DevTech" /></p>
+
+# Silverlight DevTech apps
+
+A **Silverlight DevTech** project · © 2026 Silverlight DevTech. Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
+
+The homepage at **https://lance6x5.github.io/** lists every Silverlight DevTech web app and links to each one. Each app is its own repo and GitHub Pages site under `https://lance6x5.github.io/<repo>/`.
+
+## What's here
+
+Plain static HTML, CSS and JS. There's no build step and no dependencies.
+
+| File | Purpose |
+|---|---|
+| `index.html` | The page |
+| `styles.css` | "Constellation" theme: dark sky, glass cards that glow in each app's brand colour |
+| `main.js` | Renders the cards and category filter, and draws the twinkling starfield (respects reduced motion) |
+| `apps.js` | **The app catalogue.** Add an entry here to list a new app |
+| `icons/` | One SVG mark per app |
+| `404.html` | Not-found page linking back home |
+
+## Adding an app
+
+1. Copy the app's logo mark into `icons/<brand>.svg`.
+2. Add an entry to `APPS` in `apps.js` with `id` (repo name), `name`, `icon`, `color`, `cat`, `tagline` and `blurb`.
+3. Bump `SITE.version` in `apps.js`, add a `CHANGELOG.md` entry, commit and push. GitHub Pages publishes `main` automatically.
+
+## Local preview
+
+```bash
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Privacy
+
+The homepage makes no network requests beyond its own files: no analytics, no cookies, no third-party fonts.
+
+## License
+
+Free for personal, educational, research, nonprofit and other noncommercial use under the PolyForm Noncommercial License 1.0.0. Commercial use requires a separate commercial license from Silverlight DevTech; ask via a GitHub issue. Anyone redistributing must keep `LICENSE.md` and its `Required Notice` line. This is source-available, not OSI open source.
+
+## Trademarks
+
+Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.

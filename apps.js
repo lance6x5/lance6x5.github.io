@@ -1,0 +1,36 @@
+// App catalogue for the homepage. Add a new app here and it appears on the page.
+// id = GitHub repo name (also the Pages path), icon = file in icons/, color = brand colour.
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.0.0' };
+
+window.APPS = [
+  { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
+    tagline: 'Bridge the gaps. Maximize your time off.',
+    blurb: 'Plans PTO around weekends and holidays to squeeze out the longest breaks, then exports them to your calendar.' },
+  { id: 'meeting-cost-timer', name: 'Burnrate', icon: 'burnrate', color: '#c2410c', cat: 'Work',
+    tagline: 'Every minute has a price tag.',
+    blurb: 'A live, screen-shareable ticker showing what a meeting costs in real time.' },
+  { id: 'org-span-visualizer', name: 'Spanscope', icon: 'spanscope', color: '#5b3fd6', cat: 'Work',
+    tagline: 'See every span of control at a glance.',
+    blurb: 'Drop in an org roster CSV for an interactive chart that flags spans too wide or too narrow. Your file never leaves the browser.' },
+  { id: 'prompt-library', name: 'Promptvault', icon: 'promptvault', color: '#7c3aed', cat: 'AI',
+    tagline: 'Your best prompts, kept and ready.',
+    blurb: 'Save, tag, search and reuse AI prompts with {{variables}}, version history, and optional bring-your-own-key "Run with AI".' },
+  { id: 'diy-calc-suite', name: 'Measure Twice', icon: 'measure-twice', color: '#1b4f8a', cat: 'Home',
+    tagline: 'Cut once. Buy right.',
+    blurb: 'Paint, deck, concrete, drywall, flooring and mulch estimators that build a printable shopping list.' },
+  { id: 'home-maintenance-tracker', name: 'Hearthkeep', icon: 'hearthkeep', color: '#3b5b8f', cat: 'Home',
+    tagline: 'Home care, season by season.',
+    blurb: 'Tracks recurring home maintenance, nudges you when it is due, and exports schedules to your calendar.' },
+  { id: 'road-trip-packer', name: 'Trunkful', icon: 'trunkful', color: '#ea580c', cat: 'Family',
+    tagline: 'Every bag, every traveler, one checklist.',
+    blurb: 'Packing lists from trip templates with a section per traveler, shareable by link with no account.' },
+  { id: 'chore-board', name: 'Chore Champs', icon: 'chore-champs', color: '#2f5bea', cat: 'Family',
+    tagline: 'Little helpers, big wins.',
+    blurb: 'A family chore and allowance board: kids earn points, a parent PIN approves completions and rewards.' },
+  { id: 'orbit-sim', name: 'Gravitas', icon: 'gravitas', color: '#6d5dfc', cat: 'Learn',
+    tagline: 'A gravity sandbox where every body attracts.',
+    blurb: 'Fling planets, build orbits and learn how N-body physics simulations work, with the maths explained.' },
+];
+
+window.appUrl = (a) => `https://${SITE.owner}.github.io/${a.id}/`;
+window.repoUrl = (a) => `https://github.com/${SITE.owner}/${a.id}`;
