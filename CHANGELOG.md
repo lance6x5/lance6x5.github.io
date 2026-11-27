@@ -4,6 +4,14 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-27
+
+### Added
+- Lazarus7 (HP Stream 7 recovery wizard) in a new "Tools" category, with a square icon cropped from its logo. The footer and README note that Lazarus7 keeps its own MIT license.
+
+### Changed
+- Card icons load immediately instead of lazily (they are tiny SVGs), so they never appear blank.
+
 ## [1.0.1] - 2026-11-27
 
 ### Fixed
@@ -12,11 +20,12 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 ## [1.0.0] - 2026-11-27
 
 ### Added
-- Homepage listing all Silverlight DevTech apps, with the "Constellation" theme: twinkling parallax starfield, glass cards glowing in each app's brand colour, and category filters (Work, AI, Home, Family, Learn).
+- Homepage listing all Silverlight DevTech apps, with the "Constellation" theme: twinkling parallax starfield, glass cards glowing in each app's brand colour, and category filters (Work, AI, Home, Family, Learn, Tools).
 - Each card links to the live app and its source repo.
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/lance6x5/lance6x5.github.io/releases/tag/v1.0.0

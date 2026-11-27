@@ -15,7 +15,7 @@
     grid.innerHTML = APPS.filter((a) => cat === 'All' || a.cat === cat).map((a) => `
       <article class="card" style="--c:${esc(a.color)}">
         <div class="top">
-          <img src="icons/${esc(a.icon)}.svg" alt="" width="56" height="56" loading="lazy" />
+          <img src="icons/${esc(a.icon)}.svg" alt="" width="56" height="56" />
           <div><h2><a href="${appUrl(a)}">${esc(a.name)}</a></h2><span class="cat">${esc(a.cat)}</span></div>
         </div>
         <p class="tag">${esc(a.tagline)}</p>
