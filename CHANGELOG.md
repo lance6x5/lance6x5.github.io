@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-11-27
+
+### Fixed
+- Clicking anywhere on an app card (including "Open app") now opens the app. The card link only covered the top row before.
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
@@ -12,5 +17,6 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/lance6x5/lance6x5.github.io/releases/tag/v1.0.0

@@ -1,6 +1,6 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/, color = brand colour.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.0.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.0.1' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
