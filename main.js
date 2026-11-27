@@ -15,7 +15,7 @@
     grid.innerHTML = APPS.filter((a) => cat === 'All' || a.cat === cat).map((a) => `
       <article class="card" style="--c:${esc(a.color)}">
         <div class="top">
-          <img src="icons/${esc(a.icon)}.svg" alt="" width="56" height="56" />
+          <img src="icons/${esc(a.icon.includes('.') ? a.icon : a.icon + '.svg')}" alt="" width="56" height="56" />
           <div><h2><a href="${appUrl(a)}">${esc(a.name)}</a></h2><span class="cat">${esc(a.cat)}</span></div>
         </div>
         <p class="tag">${esc(a.tagline)}</p>
@@ -55,11 +55,14 @@
     const sel = document.getElementById('fb-app');
     const update = () => {
       fbApp = sel.value;
-      const repo = `https://github.com/${SITE.owner}/${fbApp}/issues/new`;
+      const app = APPS.find((a) => a.id === fbApp);
+      const here = !app || app.issuesHere;
+      const repo = `https://github.com/${SITE.owner}/${here ? HOME.id : fbApp}/issues/new`;
       const name = sel.options[sel.selectedIndex].text;
+      const prefix = app && app.issuesHere ? `${app.name}: ` : '';
       const bug = document.getElementById('fb-bug'), feat = document.getElementById('fb-feature');
-      bug.href = `${repo}?template=bug_report.yml&title=${encodeURIComponent('[Bug]: ')}`;
-      feat.href = `${repo}?template=feature_request.yml&title=${encodeURIComponent('[Feature]: ')}`;
+      bug.href = `${repo}?template=bug_report.yml&title=${encodeURIComponent('[Bug]: ' + prefix)}`;
+      feat.href = `${repo}?template=feature_request.yml&title=${encodeURIComponent('[Feature]: ' + prefix)}`;
       bug.setAttribute('aria-label', `Report a bug in ${name} (opens GitHub)`);
       feat.setAttribute('aria-label', `Request a feature for ${name} (opens GitHub)`);
     };

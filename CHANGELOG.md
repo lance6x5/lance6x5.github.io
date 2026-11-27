@@ -4,6 +4,13 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-11-27
+
+### Added
+- R²z Aurora WLED (browser WLED controller) in the Home category, and in the issue-form app dropdowns. The footer notes it is proprietary.
+- Card icons can be PNG as well as SVG.
+- Apps whose repo has no issue forms (R²z Aurora WLED) send Bug/Feature feedback to this repo's forms, with the app name in the title.
+
 ## [1.3.0] - 2026-11-27
 
 ### Added
@@ -47,7 +54,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.1.0...v1.1.1

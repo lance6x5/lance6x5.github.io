@@ -1,6 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
-// id = GitHub repo name (also the Pages path), icon = file in icons/, color = brand colour.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.3.0' };
+// id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
+// issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.4.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -33,6 +34,9 @@ window.APPS = [
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
+  { id: 'aurora-wled-web', name: 'R²z Aurora WLED', icon: 'aurora-wled.png', color: '#22d3ee', cat: 'Home', issuesHere: true,
+    tagline: 'Your WLED lights, straight from the browser.',
+    blurb: 'Control, group and set scenes for WLED lights on your Wi-Fi with no hub to install. Needs Chrome or Edge 142+ on the same network.' },
   { id: 'Lazarus7', name: 'Lazarus7', icon: 'lazarus7', color: '#e23b1a', cat: 'Tools',
     tagline: 'Raise your 7-inch HP tablet from the dead.',
     blurb: 'A guided recovery wizard for the HP Stream 7: diagnose in the browser, back up and restore Windows 8.1, or deploy Debian. Not affiliated with HP Inc.' },
