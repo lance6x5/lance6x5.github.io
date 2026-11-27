@@ -1,6 +1,6 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/, color = brand colour.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.2.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.3.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -30,6 +30,9 @@ window.APPS = [
   { id: 'orbit-sim', name: 'Gravitas', icon: 'gravitas', color: '#6d5dfc', cat: 'Learn',
     tagline: 'A gravity sandbox where every body attracts.',
     blurb: 'Fling planets, build orbits and learn how N-body physics simulations work, with the maths explained.' },
+  { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
+    tagline: 'Your year, in one bright card.',
+    blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
   { id: 'Lazarus7', name: 'Lazarus7', icon: 'lazarus7', color: '#e23b1a', cat: 'Tools',
     tagline: 'Raise your 7-inch HP tablet from the dead.',
     blurb: 'A guided recovery wizard for the HP Stream 7: diagnose in the browser, back up and restore Windows 8.1, or deploy Debian. Not affiliated with HP Inc.' },

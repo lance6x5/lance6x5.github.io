@@ -21,27 +21,54 @@
         <p class="tag">${esc(a.tagline)}</p>
         <p class="blurb">${esc(a.blurb)}</p>
         <div class="links"><span class="open" aria-hidden="true">Open app →</span><a href="${repoUrl(a)}">Source<span class="sr"> code for ${esc(a.name)}</span></a></div>
-      </article>`).join('');
+      </article>`).join('') + feedbackCard();
+    bindFeedback();
     nav.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === cat)));
   }
+  // --- Feedback card: compact tile at the end of the grid ------------------
+  // Bug / feature links point at the chosen app's own repo; idea + question go to this repo.
+  const HOME = { id: 'lance6x5.github.io', name: 'Homepage / not sure' };
+  const SITE_REPO = `https://github.com/${SITE.owner}/${HOME.id}`;
+  let fbApp = HOME.id; // remembered across filter changes
+
+  function feedbackCard() {
+    const opts = [HOME, ...APPS].map((a) =>
+      `<option value="${esc(a.id)}"${a.id === fbApp ? ' selected' : ''}>${esc(a.name)}</option>`).join('');
+    return `
+      <article class="card fb-card" id="feedback" style="--c:#5eead4" aria-labelledby="fb-h">
+        <div class="top">
+          <span class="fb-mark" aria-hidden="true">💬</span>
+          <div><h2 id="fb-h">Feedback &amp; ideas</h2><span class="cat">Tell us</span></div>
+        </div>
+        <div class="fb-app"><label for="fb-app">App</label><select id="fb-app">${opts}</select></div>
+        <div class="fb-links">
+          <a id="fb-bug" target="_blank" rel="noopener">🐞 Bug</a>
+          <a id="fb-feature" target="_blank" rel="noopener">✨ Feature</a>
+          <a href="${SITE_REPO}/issues/new?template=app_idea.yml" target="_blank" rel="noopener" aria-label="Suggest a new app (opens GitHub)">💡 App idea</a>
+          <a href="${SITE_REPO}/discussions/categories/q-a" target="_blank" rel="noopener" aria-label="Ask a question (opens GitHub)">❓ Question</a>
+        </div>
+        <p class="fb-note">Opens GitHub (free account needed). No personal data, please.</p>
+      </article>`;
+  }
+
+  function bindFeedback() {
+    const sel = document.getElementById('fb-app');
+    const update = () => {
+      fbApp = sel.value;
+      const repo = `https://github.com/${SITE.owner}/${fbApp}/issues/new`;
+      const name = sel.options[sel.selectedIndex].text;
+      const bug = document.getElementById('fb-bug'), feat = document.getElementById('fb-feature');
+      bug.href = `${repo}?template=bug_report.yml&title=${encodeURIComponent('[Bug]: ')}`;
+      feat.href = `${repo}?template=feature_request.yml&title=${encodeURIComponent('[Feature]: ')}`;
+      bug.setAttribute('aria-label', `Report a bug in ${name} (opens GitHub)`);
+      feat.setAttribute('aria-label', `Request a feature for ${name} (opens GitHub)`);
+    };
+    sel.addEventListener('change', update);
+    update();
+  }
+
   nav.addEventListener('click', (e) => { if (e.target.matches('button')) render(e.target.textContent); });
   render('All');
-
-  // --- Feedback: point bug / feature links at the chosen app's own repo ------
-  const HOME = { id: 'lance6x5.github.io', name: 'Homepage / not sure' };
-  const sel = document.getElementById('fb-app');
-  sel.innerHTML = [HOME, ...APPS].map((a) => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
-  function updateFeedback() {
-    const repo = `https://github.com/${SITE.owner}/${sel.value}/issues/new`;
-    const name = sel.options[sel.selectedIndex].text;
-    const bug = document.getElementById('fb-bug'), feat = document.getElementById('fb-feature');
-    bug.href = `${repo}?template=bug_report.yml&title=${encodeURIComponent('[Bug]: ')}`;
-    feat.href = `${repo}?template=feature_request.yml&title=${encodeURIComponent('[Feature]: ')}`;
-    bug.setAttribute('aria-label', `Report a bug in ${name} (opens GitHub)`);
-    feat.setAttribute('aria-label', `Request a feature for ${name} (opens GitHub)`);
-  }
-  sel.addEventListener('change', updateFeedback);
-  updateFeedback();
 
   // --- Starfield: twinkling stars with gentle scroll parallax ----------------
   const cv = document.getElementById('sky');

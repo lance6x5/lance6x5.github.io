@@ -7,7 +7,7 @@ body:
     id: app
     attributes:
       label: Where did it happen?
-      options: [Homepage, Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Lazarus7, Other / not sure]
+      options: [Homepage, Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Yearglow, Lazarus7, Other / not sure]
     validations:
       required: true
   - type: textarea
