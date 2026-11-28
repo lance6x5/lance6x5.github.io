@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.9.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.10.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -19,6 +19,12 @@ window.APPS = [
   { id: 'garden-planner', name: 'Plotwise', icon: 'plotwise', color: '#4d7c0f', cat: 'Home',
     tagline: 'Plan it. Plant it. Pick it.',
     blurb: 'Find your growing zone and frost dates, lay out raised beds, get a planting calendar for 60 crops, and log your harvest. Works offline.' },
+  { id: 'private-transcriber', name: 'Hushscribe', icon: 'hushscribe', color: '#0d9488', cat: 'AI',
+    tagline: 'Your words, transcribed on your device.',
+    blurb: 'Record or upload audio and transcribe it with an open-source Whisper model running in your browser. Export TXT, SRT or VTT. Audio is never uploaded.' },
+  { id: 'status-report-coach', name: 'Statuscraft', icon: 'statuscraft', color: '#0f766e', cat: 'Work',
+    tagline: 'Rough notes in. Clear status out.',
+    blurb: 'Turn rough project notes into an outcome-first status report that pastes cleanly into Outlook, Teams and Excel. Use your own AI key, or copy the prompt.' },
   { id: 'diy-calc-suite', name: 'Measure Twice', icon: 'measure-twice', color: '#1b4f8a', cat: 'Home',
     tagline: 'Cut once. Buy right.',
     blurb: 'Paint, deck, concrete, drywall, flooring and mulch estimators that build a printable shopping list.' },
