@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-11-27
+
+### Added
+- Zenith (2-year calisthenics program) in a new Fitness category, the sitemap and the issue-form app dropdowns. It is proprietary, noted in the footer; its feedback goes to this repo.
+
 ## [1.5.0] - 2026-11-27
 
 ### Added
@@ -60,7 +65,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.5.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.6.0...HEAD
+[1.6.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.2.0...v1.3.0
