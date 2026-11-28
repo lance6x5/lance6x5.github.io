@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-11-27
+
+### Added
+- Brickshift (brick breaker) and Mindspark (memory and pattern games), Family Arcade games 2 and 3, in the Games category, the sitemap and the issue-form app dropdowns.
+
 ## [1.10.0] - 2026-11-27
 
 ### Added
@@ -85,7 +90,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.10.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.11.0...HEAD
+[1.11.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.10.0...v1.11.0
 [1.10.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.7.0...v1.8.0

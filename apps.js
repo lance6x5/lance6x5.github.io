@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.10.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.11.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -46,6 +46,12 @@ window.APPS = [
   { id: 'gravity-flip-runner', name: 'Flipside', icon: 'flipside', color: '#d946ef', cat: 'Games',
     tagline: 'Flip gravity. Dodge everything.',
     blurb: 'An endless runner where a tap flips you between floor and ceiling. Kid Mode with 3 lives and a shield, Pro Mode with zappers. Works offline.' },
+  { id: 'color-brick-breaker', name: 'Brickshift', icon: 'brickshift', color: '#f97316', cat: 'Games',
+    tagline: 'Break bricks. Shift colours. Change everything.',
+    blurb: 'Paddle-and-ball action where red, blue and green bricks give your ball fire, multi-ball or a wide paddle. Six hand-made levels that repeat faster.' },
+  { id: 'memory-cascade', name: 'Mindspark', icon: 'mindspark', color: '#14b8a6', cat: 'Games',
+    tagline: 'Flip, match, remember. Light up your brain.',
+    blurb: 'Two brain games in one: an emoji memory grid with Animals, Space and Food themes, and a musical light-up pattern game that grows each round.' },
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
