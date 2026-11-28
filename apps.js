@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.11.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.12.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -52,6 +52,9 @@ window.APPS = [
   { id: 'memory-cascade', name: 'Mindspark', icon: 'mindspark', color: '#14b8a6', cat: 'Games',
     tagline: 'Flip, match, remember. Light up your brain.',
     blurb: 'Two brain games in one: an emoji memory grid with Animals, Space and Food themes, and a musical light-up pattern game that grows each round.' },
+  { id: 'gem-catcher', name: 'Gemfall', icon: 'gemfall', color: '#a855f7', cat: 'Games',
+    tagline: 'Catch the sparkle. Dodge the rocks.',
+    blurb: 'Steer a star scoop to catch falling gems and stars while dodging space rocks. Combo streaks, x2/x3 bonuses, Endless and 60-second Time Attack modes.' },
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
