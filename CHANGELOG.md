@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-11-27
+
+### Added
+- Plotwise (garden planner) in the Home category, the sitemap and the issue-form app dropdowns. `robots.txt` now also lists Plotwise's sitemap so its crop guides can be found.
+
 ## [1.7.0] - 2026-11-27
 
 ### Changed
@@ -70,7 +75,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.8.0...HEAD
+[1.8.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.4.0...v1.5.0

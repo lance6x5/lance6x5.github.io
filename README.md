@@ -18,7 +18,7 @@ Plain static HTML, CSS and JS. There's no build step and no dependencies.
 | `apps.js` | **The app catalogue.** Add an entry here to list a new app |
 | `icons/` | One SVG mark per app |
 | `404.html` | Not-found page linking back home |
-| `robots.txt`, `sitemap.xml` | Search-engine files for the whole domain (project sites can't serve their own `robots.txt`); `robots.txt` also points to Fileward's per-tool sitemap |
+| `robots.txt`, `sitemap.xml` | Search-engine files for the whole domain (project sites can't serve their own `robots.txt`); `robots.txt` also points to Fileward's and Plotwise's own sitemaps |
 
 ## Feedback & ideas
 
@@ -49,7 +49,7 @@ Free for personal, educational, research, nonprofit and other noncommercial use 
 
 ## Trademarks
 
-Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Fileward, Yearglow, Zenith, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
+Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Plotwise, Fileward, Yearglow, Zenith, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
 
 **Lazarus7** is listed here too but keeps its own [MIT License](https://github.com/lance6x5/Lazarus7/blob/main/LICENSE) (© 2026 lance6x5). Its card icon in `icons/lazarus7.svg` is a crop of its MIT-licensed logo. Lazarus7 is not affiliated with HP Inc.
 
