@@ -7,7 +7,7 @@ body:
     id: app
     attributes:
       label: Where did it happen?
-      options: [Homepage, Bridgewise, Burnrate, Spanscope, Promptvault, Hushscribe, Clearcut, Statuscraft, Plotwise, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Fileward, Flipside, Brickshift, Mindspark, Gemfall, Yearglow, Zenith, R²z Aurora WLED, Lazarus7, Other / not sure]
+      options: [Homepage, Bridgewise, Burnrate, Spanscope, Promptvault, Hushscribe, Clearcut, Duelbench, Statuscraft, Plotwise, Measure Twice, Hearthkeep, Trunkful, Chore Champs, Gravitas, Fileward, Flipside, Brickshift, Mindspark, Gemfall, Yearglow, Zenith, R²z Aurora WLED, Lazarus7, Other / not sure]
     validations:
       required: true
   - type: textarea

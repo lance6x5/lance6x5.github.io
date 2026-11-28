@@ -6,3 +6,4 @@ Sitemap: https://lance6x5.github.io/private-file-toolkit/sitemap.xml
 Sitemap: https://lance6x5.github.io/garden-planner/sitemap.xml
 Sitemap: https://lance6x5.github.io/private-transcriber/sitemap.xml
 Sitemap: https://lance6x5.github.io/background-remover/sitemap.xml
+Sitemap: https://lance6x5.github.io/model-arena/sitemap.xml

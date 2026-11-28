@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.14.0] - 2026-11-27
+
+### Added
+- Duelbench (model arena + AI cost calculator, AI) in the issue-form app dropdowns; the sitemap lists the arena and its /cost-calculator/ page, and `robots.txt` lists its sitemap.
+
 ## [1.13.0] - 2026-11-27
 
 ### Added
@@ -100,7 +105,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.13.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.14.0...HEAD
+[1.14.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.13.0...v1.14.0
 [1.13.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.12.0...v1.13.0
 [1.12.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.11.0...v1.12.0
 [1.11.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.10.0...v1.11.0
