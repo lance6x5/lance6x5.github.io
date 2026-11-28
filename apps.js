@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.12.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.13.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -22,6 +22,9 @@ window.APPS = [
   { id: 'private-transcriber', name: 'Hushscribe', icon: 'hushscribe', color: '#0d9488', cat: 'AI',
     tagline: 'Your words, transcribed on your device.',
     blurb: 'Record or upload audio and transcribe it with an open-source Whisper model running in your browser. Export TXT, SRT or VTT. Audio is never uploaded.' },
+  { id: 'background-remover', name: 'Clearcut', icon: 'clearcut', color: '#e11d48', cat: 'AI',
+    tagline: 'Cut out the background. Keep the photo to yourself.',
+    blurb: 'Remove photo backgrounds with an open-source AI model running in your browser. Transparent, colour, blurred or custom backgrounds, refine brush, batch ZIP. Never uploaded.' },
   { id: 'status-report-coach', name: 'Statuscraft', icon: 'statuscraft', color: '#0f766e', cat: 'Work',
     tagline: 'Rough notes in. Clear status out.',
     blurb: 'Turn rough project notes into an outcome-first status report that pastes cleanly into Outlook, Teams and Excel. Use your own AI key, or copy the prompt.' },
