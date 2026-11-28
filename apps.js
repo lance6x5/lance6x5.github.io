@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.15.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.16.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -43,6 +43,9 @@ window.APPS = [
   { id: 'road-trip-packer', name: 'Trunkful', icon: 'trunkful', color: '#ea580c', cat: 'Family',
     tagline: 'Every bag, every traveler, one checklist.',
     blurb: 'Packing lists from trip templates with a section per traveler, shareable by link with no account.' },
+  { id: 'bedtime-story-studio', name: 'Moonpage', icon: 'moonpage', color: '#4338ca', cat: 'Family',
+    tagline: 'Gentle stories for sleepy heads.',
+    blurb: 'Tap together a hero, place and lesson to make a gentle, illustrated bedtime story that reads itself aloud. Parent-gated settings, your own AI key, sample stories included.' },
   { id: 'chore-board', name: 'Chore Champs', icon: 'chore-champs', color: '#2f5bea', cat: 'Family',
     tagline: 'Little helpers, big wins.',
     blurb: 'A family chore and allowance board: kids earn points, a parent PIN approves completions and rewards.' },

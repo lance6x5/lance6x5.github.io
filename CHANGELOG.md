@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.16.0] - 2026-11-27
+
+### Added
+- Moonpage (bedtime story studio, Family) in the sitemap and issue-form app dropdowns.
+
 ## [1.15.0] - 2026-11-27
 
 ### Added
@@ -110,7 +115,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.15.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.16.0...HEAD
+[1.16.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.13.0...v1.14.0
 [1.13.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.12.0...v1.13.0
