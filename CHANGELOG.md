@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.21.0] - 2026-11-30
+
+### Added
+- QRaft (QR code studio) in the Tools category, the sitemap and the issue-form app dropdowns; `robots.txt` lists its per-type sitemap. (Its icon landed early in commit 474fd9a.)
+
 ## [1.20.0] - 2026-11-30
 
 ### Added
@@ -135,7 +140,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.20.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.21.0...HEAD
+[1.21.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.17.0...v1.18.0
