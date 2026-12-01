@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.17.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.18.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -73,6 +73,9 @@ window.APPS = [
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
+  { id: 'habit-tracker', name: 'Daystack', icon: 'daystack', color: '#7c3aed', cat: 'Life',
+    tagline: 'Stack good days.',
+    blurb: 'One-tap habit tracking with streaks, earned freeze days, year heatmaps and a weekly review. Yes/no, count and timed habits. No account, works offline.' },
   { id: 'zenith', name: 'Zenith', icon: 'zenith', color: '#3987e5', cat: 'Fitness', issuesHere: true,
     tagline: 'Zero to Zenith.',
     blurb: 'A 2-year calisthenics program from your first push-up to front levers, with adaptive progression, a hands-free player and animated demos. Profiles for a shared screen.' },

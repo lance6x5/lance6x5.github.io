@@ -49,7 +49,7 @@ Free for personal, educational, research, nonprofit and other noncommercial use 
 
 ## Trademarks
 
-Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Hushscribe, Clearcut, Folio, Duelbench, Statuscraft, Measure Twice, Hearthkeep, Trunkful, Moonpage, Chore Champs, Gravitas, Plotwise, Fileward, Flipside, Brickshift, Mindspark, Gemfall, Tessera, Yearglow, Zenith, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
+Silverlight DevTech, the app names (Bridgewise, Burnrate, Spanscope, Promptvault, Hushscribe, Clearcut, Folio, Duelbench, Statuscraft, Measure Twice, Hearthkeep, Trunkful, Moonpage, Chore Champs, Gravitas, Plotwise, Fileward, Flipside, Brickshift, Mindspark, Gemfall, Tessera, Yearglow, Daystack, Zenith, R²z Aurora WLED) and their logos are trademarks of Silverlight DevTech. The license covers the code only, not the names or logos.
 
 **Lazarus7** is listed here too but keeps its own [MIT License](https://github.com/lance6x5/Lazarus7/blob/main/LICENSE) (© 2026 lance6x5). Its card icon in `icons/lazarus7.svg` is a crop of its MIT-licensed logo. Lazarus7 is not affiliated with HP Inc.
 

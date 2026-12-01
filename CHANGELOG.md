@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.18.0] - 2026-11-30
+
+### Added
+- Daystack (habit and streak tracker) in a new Life category, the sitemap and the issue-form app dropdowns. The app-idea form now lists all current categories.
+
 ## [1.17.0] - 2026-11-30
 
 ### Added
@@ -120,7 +125,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.17.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.18.0...HEAD
+[1.18.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.16.0...v1.17.0
 [1.16.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.14.0...v1.15.0
