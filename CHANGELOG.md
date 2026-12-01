@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.24.0] - 2026-12-01
+
+### Added
+- Sealed (encrypted links and password tools) in the Tools category, the sitemap, the footer list and the issue-form app dropdowns, with its card icon. (Its catalogue entry and the 1.24.0 version number landed early, inside the 1.23.0 commit.)
+
 ## [1.23.0] - 2026-12-01
 
 ### Added
@@ -150,7 +155,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.23.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...HEAD
+[1.24.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.23.0...v1.24.0
 [1.23.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.22.0...v1.23.0
 [1.22.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.21.0...v1.22.0
 [1.21.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.20.0...v1.21.0
