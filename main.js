@@ -8,6 +8,10 @@
   document.getElementById('count').textContent = APPS.length;
   document.getElementById('ver').textContent = SITE.version;
 
+  // Each app's current version, kept up to date by .github/workflows/versions.yml.
+  let versions = {};
+  const verBadge = (a) => versions[a.id] ? `<span class="ver" title="${esc(a.name)} version ${esc(versions[a.id])}">v${esc(versions[a.id])}</span>` : '';
+
   const cats = ['All', ...new Set(APPS.map((a) => a.cat))];
   nav.innerHTML = cats.map((c) => `<button type="button" aria-pressed="false">${esc(c)}</button>`).join('');
 
@@ -16,7 +20,7 @@
       <article class="card" style="--c:${esc(a.color)}">
         <div class="top">
           <img src="icons/${esc(a.icon.includes('.') ? a.icon : a.icon + '.svg')}" alt="" width="56" height="56" />
-          <div><h2><a href="${appUrl(a)}">${esc(a.name)}</a></h2><span class="cat">${esc(a.cat)}</span></div>
+          <div><h2><a href="${appUrl(a)}">${esc(a.name)}</a></h2><span class="cat">${esc(a.cat)}</span>${verBadge(a)}</div>
         </div>
         <p class="tag">${esc(a.tagline)}</p>
         <p class="blurb">${esc(a.blurb)}</p>
@@ -72,6 +76,12 @@
 
   nav.addEventListener('click', (e) => { if (e.target.matches('button')) render(e.target.textContent); });
   render('All');
+  fetch('versions.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((v) => {
+    if (!v || !v.apps) return;
+    versions = v.apps;
+    const current = nav.querySelector('[aria-pressed="true"]');
+    render(current ? current.textContent : 'All');
+  }).catch(() => {});
 
   // --- Starfield: twinkling stars with gentle scroll parallax ----------------
   const cv = document.getElementById('sky');

@@ -61,6 +61,8 @@ h1 { font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 1.12; margin: 22px 0 10
 .card h2 a:focus-visible { outline: none; }
 .card:has(h2 a:focus-visible) { outline: 3px solid var(--accent); outline-offset: 3px; }
 .cat { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+.ver { margin-left: 8px; padding: 1px 7px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--c) 55%, transparent);
+  font-size: .72rem; font-variant-numeric: tabular-nums; letter-spacing: .02em; color: var(--muted); white-space: nowrap; }
 .tag { margin: 0; font-weight: 600; color: #e2e4ff; }
 .blurb { margin: 0; color: var(--muted); font-size: .95rem; flex: 1; }
 .links { display: flex; justify-content: space-between; align-items: center; font-size: .9rem; }

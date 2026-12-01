@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.25.0] - 2026-12-01
+
+### Added
+- Each app card shows the app's current version. versions.json lists them, read from each app's repo (package.json, a version.js constant, its latest tag, or its changelog) by scripts/update-versions.mjs, and the Update app versions workflow refreshes it every 6 hours and whenever the catalogue changes.
+
 ## [1.24.0] - 2026-12-01
 
 ### Added
@@ -155,7 +160,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...HEAD
+[1.25.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...v1.25.0
 [1.24.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.23.0...v1.24.0
 [1.23.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.22.0...v1.23.0
 [1.22.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.21.0...v1.22.0
