@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Glyph">
+  <!-- Glyph mark: a stylised QR code with its three finder squares. -->
+  <rect width="512" height="512" rx="112" fill="#0e7490"/>
+  <rect x="96" y="96" width="320" height="320" rx="28" fill="#ecfeff"/>
+  <g fill="#0e7490">
+    <path fill-rule="evenodd" d="M128 128h96v96h-96zM148 148v56h56v-56z"/>
+    <rect x="164" y="164" width="24" height="24"/>
+    <path fill-rule="evenodd" d="M288 128h96v96h-96zM308 148v56h56v-56z"/>
+    <rect x="324" y="164" width="24" height="24"/>
+    <path fill-rule="evenodd" d="M128 288h96v96h-96zM148 308v56h56v-56z"/>
+    <rect x="164" y="324" width="24" height="24"/>
+    <rect x="244" y="128" width="24" height="40"/>
+    <rect x="244" y="196" width="24" height="64"/>
+    <rect x="128" y="244" width="64" height="24"/>
+    <rect x="288" y="244" width="40" height="24"/>
+    <rect x="352" y="244" width="32" height="56"/>
+    <rect x="244" y="292" width="40" height="24"/>
+    <rect x="300" y="332" width="24" height="52"/>
+    <rect x="244" y="344" width="32" height="40"/>
+    <rect x="344" y="328" width="40" height="24"/>
+    <rect x="352" y="368" width="32" height="16"/>
+  </g>
+</svg>

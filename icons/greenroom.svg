@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Greenroom">
+  <!-- Greenroom mark: a webcam view of a person, with a level meter and a "ready" light. -->
+  <rect width="512" height="512" rx="112" fill="#166534"/>
+  <rect x="96" y="128" width="320" height="224" rx="24" fill="#dcfce7"/>
+  <circle cx="256" cy="214" r="46" fill="#22c55e"/>
+  <path d="M168 352c14-52 48-80 88-80s74 28 88 80z" fill="#22c55e"/>
+  <rect x="176" y="384" width="160" height="16" rx="8" fill="#14532d"/>
+  <path d="M176 392h112" stroke="#86efac" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="380" cy="160" r="14" fill="#facc15"/>
+</svg>

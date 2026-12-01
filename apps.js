@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.19.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.20.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -55,6 +55,21 @@ window.APPS = [
   { id: 'private-file-toolkit', name: 'Fileward', icon: 'fileward', color: '#be123c', cat: 'Tools',
     tagline: 'Your files stay yours.',
     blurb: 'Merge, split, reorder and truly redact PDFs; compress, convert and resize images; HEIC to JPG; strip photo metadata. All on your device, never uploaded.' },
+  { id: 'vellum', name: 'Vellum', icon: 'vellum', color: '#1b4965', cat: 'Tools', issuesHere: true,
+    tagline: 'Scan it flat. Keep it private.',
+    blurb: 'A document scanner that finds the page, flattens it and cleans it up, then saves a multi-page PDF. No watermark, no account, nothing uploaded.' },
+  { id: 'bespoke', name: 'Bespoke', icon: 'bespoke', color: '#9a3412', cat: 'Tools', issuesHere: true,
+    tagline: 'Photos and signatures, cut to fit the form.',
+    blurb: 'Resize photos and signatures to the exact pixel size, KB window and DPI that exam, job and visa forms ask for. Crops, cleans signatures, never uploads.' },
+  { id: 'veil', name: 'Veil', icon: 'veil', color: '#334155', cat: 'Tools', issuesHere: true,
+    tagline: 'Share the photo, not where you took it.',
+    blurb: 'See the hidden GPS location, device model and serial numbers in your photos, then strip them without re-compressing. JPEG, PNG and WebP, one or a whole batch.' },
+  { id: 'glyph', name: 'Glyph', icon: 'glyph', color: '#0e7490', cat: 'Tools', issuesHere: true,
+    tagline: 'QR codes with no strings attached.',
+    blurb: 'Make QR codes for links, Wi-Fi, contacts, email and texts with no tracking or expiring links, and read them with your camera. PNG, SVG and a printable Wi-Fi card.' },
+  { id: 'greenroom', name: 'Greenroom', icon: 'greenroom', color: '#166534', cat: 'Work', issuesHere: true,
+    tagline: 'Look and sound ready before you join.',
+    blurb: 'A pre-call check of your camera framing, eye level, lighting and microphone, one fix at a time, with a quick preview. Nothing is recorded or sent.' },
   { id: 'gravity-flip-runner', name: 'Flipside', icon: 'flipside', color: '#d946ef', cat: 'Games',
     tagline: 'Flip gravity. Dodge everything.',
     blurb: 'An endless runner where a tap flips you between floor and ceiling. Kid Mode with 3 lives and a shield, Pro Mode with zappers. Works offline.' },

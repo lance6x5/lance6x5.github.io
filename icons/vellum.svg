@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Vellum">
+  <!-- Vellum mark: a flattened page inside scanner corner brackets. -->
+  <rect width="512" height="512" rx="112" fill="#1b4965"/>
+  <path d="M168 118h128l64 64v212H168z" fill="#f6f1e4"/>
+  <path d="M296 118v64h64" fill="#d9cfb8"/>
+  <path d="M208 236h112M208 284h112M208 332h72" stroke="#1b4965" stroke-width="20" stroke-linecap="round"/>
+  <path d="M96 168V96h72M416 168V96h-72M96 344v72h72M416 344v72h-72" fill="none" stroke="#7fc8f8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

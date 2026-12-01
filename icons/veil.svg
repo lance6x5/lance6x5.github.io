@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Veil">
+  <!-- Veil mark: a photo with its location pin drawn behind a sheer veil. -->
+  <rect width="512" height="512" rx="112" fill="#334155"/>
+  <rect x="112" y="136" width="288" height="240" rx="24" fill="#e2e8f0"/>
+  <path d="M112 330l84-86 62 62 46-44 96 98v8a24 24 0 0 1-24 24H136a24 24 0 0 1-24-24z" fill="#94a3b8"/>
+  <path d="M330 168c-26 0-46 20-46 46 0 34 46 78 46 78s46-44 46-78c0-26-20-46-46-46z" fill="#f43f5e"/>
+  <circle cx="330" cy="212" r="16" fill="#e2e8f0"/>
+  <path d="M96 150c80 40 240 40 320 0v84c-80 40-240 40-320 0zM96 262c80 40 240 40 320 0v84c-80 40-240 40-320 0z" fill="#cbd5e1" opacity="0.72"/>
+</svg>

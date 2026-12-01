@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-11-30
+
+### Added
+- Five private, on-device apps: Vellum (document scanner), Bespoke (form photo and signature resizer), Veil (photo metadata remover) and Glyph (QR codes) under Tools, and Greenroom (pre-call camera and mic check) under Work. Each is in the catalogue, the sitemap, the footer, the issue-form app dropdowns and the trademark list, with its own card icon.
+
 ## [1.19.0] - 2026-11-30
 
 ### Added
@@ -130,7 +135,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.19.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.20.0...HEAD
+[1.20.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.16.0...v1.17.0

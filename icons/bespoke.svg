@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bespoke">
+  <!-- Bespoke mark: a photo frame with tailor's measuring ticks, cut to fit. -->
+  <rect width="512" height="512" rx="112" fill="#9a3412"/>
+  <rect x="140" y="150" width="232" height="232" rx="18" fill="#fff7ed"/>
+  <circle cx="256" cy="236" r="44" fill="#fdba74"/>
+  <path d="M176 352c14-46 46-70 80-70s66 24 80 70" fill="#fdba74"/>
+  <path d="M140 108h232" stroke="#fed7aa" stroke-width="16" stroke-linecap="round"/>
+  <path d="M140 92v32M198 100v16M256 92v32M314 100v16M372 92v32" stroke="#fed7aa" stroke-width="12" stroke-linecap="round"/>
+  <path d="M412 150v232" stroke="#fed7aa" stroke-width="16" stroke-linecap="round"/>
+  <path d="M396 150h32M404 208h16M396 266h32M404 324h16M396 382h32" stroke="#fed7aa" stroke-width="12" stroke-linecap="round"/>
+</svg>
