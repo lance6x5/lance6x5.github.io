@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gatehouse">
+  <!-- Gatehouse mark: an AND gate with one live (solid) and one idle (dashed) input. -->
+  <rect width="512" height="512" rx="112" fill="#1e3a8a"/>
+  <path d="M200 156h56a100 100 0 0 1 0 200h-56z" fill="#dbeafe"/>
+  <path d="M96 206h104" stroke="#facc15" stroke-width="20" stroke-linecap="round"/>
+  <path d="M96 306h104" stroke="#93c5fd" stroke-width="20" stroke-linecap="round" stroke-dasharray="22 20"/>
+  <path d="M356 256h60" stroke="#93c5fd" stroke-width="20" stroke-linecap="round" stroke-dasharray="22 20"/>
+  <circle cx="96" cy="206" r="16" fill="#facc15"/>
+  <circle cx="96" cy="306" r="16" fill="#93c5fd"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Keystride">
+  <!-- Keystride mark: keyboard keys with the home-row bumps and a speed streak. -->
+  <rect width="512" height="512" rx="112" fill="#0f172a"/>
+  <g fill="#e2e8f0">
+    <rect x="96" y="176" width="72" height="72" rx="14"/>
+    <rect x="184" y="176" width="72" height="72" rx="14"/>
+    <rect x="272" y="176" width="72" height="72" rx="14"/>
+    <rect x="360" y="176" width="56" height="72" rx="14"/>
+    <rect x="96" y="264" width="56" height="72" rx="14"/>
+    <rect x="168" y="264" width="72" height="72" rx="14"/>
+    <rect x="256" y="264" width="72" height="72" rx="14"/>
+    <rect x="344" y="264" width="72" height="72" rx="14"/>
+  </g>
+  <rect x="190" y="316" width="28" height="8" rx="4" fill="#0f172a"/>
+  <rect x="278" y="316" width="28" height="8" rx="4" fill="#0f172a"/>
+  <path d="M96 392h120M244 392h172" stroke="#38bdf8" stroke-width="20" stroke-linecap="round"/>
+  <path d="M96 128h64M188 128h48" stroke="#38bdf8" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+</svg>

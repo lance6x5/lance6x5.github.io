@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Earshot">
+  <!-- Earshot mark: a pair of beamed notes with sound waves reaching an ear. -->
+  <rect width="512" height="512" rx="112" fill="#b45309"/>
+  <path d="M168 160l144-36v168" fill="none" stroke="#fff7ed" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M168 160v170" stroke="#fff7ed" stroke-width="22"/>
+  <ellipse cx="138" cy="336" rx="38" ry="30" fill="#fff7ed" transform="rotate(-18 138 336)"/>
+  <ellipse cx="282" cy="298" rx="38" ry="30" fill="#fff7ed" transform="rotate(-18 282 298)"/>
+  <path d="M360 200c22 22 22 70 0 92M392 172c40 40 40 108 0 148" fill="none" stroke="#fcd34d" stroke-width="18" stroke-linecap="round"/>
+</svg>

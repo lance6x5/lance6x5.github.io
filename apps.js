@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.22.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.24.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -52,6 +52,21 @@ window.APPS = [
   { id: 'orbit-sim', name: 'Gravitas', icon: 'gravitas', color: '#6d5dfc', cat: 'Learn',
     tagline: 'A gravity sandbox where every body attracts.',
     blurb: 'Fling planets, build orbits and learn how N-body physics simulations work, with the maths explained.' },
+  { id: 'mnemos', name: 'Mnemos', icon: 'mnemos', color: '#5b21b6', cat: 'Learn', issuesHere: true,
+    tagline: 'Remember it for good.',
+    blurb: 'Spaced-repetition flashcards that show each card just before you\'d forget it. Cloze cards, CSV import, sample decks and backups. No account, works offline.' },
+  { id: 'keystride', name: 'Keystride', icon: 'keystride', color: '#0f172a', cat: 'Learn', issuesHere: true,
+    tagline: 'Type faster without looking.',
+    blurb: 'Touch-typing lessons row by row with a finger-coded keyboard, timed tests, and drills built from your weakest keys. QWERTY, Dvorak and Colemak. No ads.' },
+  { id: 'earshot', name: 'Earshot', icon: 'earshot', color: '#b45309', cat: 'Learn', issuesHere: true,
+    tagline: 'Train your ear, one interval at a time.',
+    blurb: 'Ear training for intervals, chords, scales and short melodies, played by a built-in synth, with a piano, a staff and a confusion chart of what you mix up.' },
+  { id: 'stepwise', name: 'Stepwise', icon: 'stepwise', color: '#0f766e', cat: 'Learn', issuesHere: true,
+    tagline: 'Watch algorithms think.',
+    blurb: 'Step through sorting, searching and pathfinding (bubble to heap sort, BFS to A*) with highlighted pseudocode, plain explanations and complexity, or race two sorts.' },
+  { id: 'gatehouse', name: 'Gatehouse', icon: 'gatehouse', color: '#1e3a8a', cat: 'Learn', issuesHere: true,
+    tagline: 'From one gate to a working adder.',
+    blurb: 'Wire logic gates and watch signals flow: live truth tables, custom chips, latches and clocks, and 11 guided lessons that build up to a 4-bit adder.' },
   { id: 'private-file-toolkit', name: 'Fileward', icon: 'fileward', color: '#be123c', cat: 'Tools',
     tagline: 'Your files stay yours.',
     blurb: 'Merge, split, reorder and truly redact PDFs; compress, convert and resize images; HEIC to JPG; strip photo metadata. All on your device, never uploaded.' },
@@ -103,6 +118,9 @@ window.APPS = [
   { id: 'aurora-wled-web', name: 'R²z Aurora WLED', icon: 'aurora-wled.png', color: '#22d3ee', cat: 'Home', issuesHere: true,
     tagline: 'Your WLED lights, straight from the browser.',
     blurb: 'Control, group and set scenes for WLED lights on your Wi-Fi with no hub to install. Needs Chrome or Edge 142+ on the same network.' },
+  { id: 'secure-share', name: 'Sealed', icon: 'sealed', color: '#0f766e', cat: 'Tools',
+    tagline: 'Secrets, sealed in the link.',
+    blurb: 'Share a password or private note as an encrypted link, with no server involved. Plus a password generator, strength check, hashes, encoders and a 2FA code viewer.' },
   { id: 'qr-studio', name: 'QRaft', icon: 'qraft', color: '#0b6157', cat: 'Tools',
     tagline: 'Static QR codes, crafted to last.',
     blurb: 'Styled QR codes for links, Wi-Fi, contacts and events, verified before download, batch from CSV, plus a scanner that warns about look-alike links.' },
