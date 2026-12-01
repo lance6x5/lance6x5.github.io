@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.16.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.17.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -67,6 +67,9 @@ window.APPS = [
   { id: 'gem-catcher', name: 'Gemfall', icon: 'gemfall', color: '#a855f7', cat: 'Games',
     tagline: 'Catch the sparkle. Dodge the rocks.',
     blurb: 'Steer a star scoop to catch falling gems and stars while dodging space rocks. Combo streaks, x2/x3 bonuses, Endless and 60-second Time Attack modes.' },
+  { id: 'block-grid-puzzle', name: 'Tessera', icon: 'tessera', color: '#14b8a6', cat: 'Games',
+    tagline: 'Place the pieces. Clear the lines. Take your time.',
+    blurb: 'A relaxing 8x8 block puzzle: drag pieces onto the grid, clear rows and columns, chain combos. No timer, undo in Kid Mode, and your game is saved if you close the tab.' },
   { id: 'year-in-review', name: 'Yearglow', icon: 'yearglow', color: '#be185d', cat: 'Creative',
     tagline: 'Your year, in one bright card.',
     blurb: 'Make a polished year-in-review card for fitness, reading, travel, family or career stats. Download or share it; nothing is uploaded.' },
