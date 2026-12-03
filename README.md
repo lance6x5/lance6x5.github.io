@@ -16,6 +16,7 @@ Plain static HTML, CSS and JS. There's no build step and no dependencies.
 | `styles.css` | "Constellation" theme: dark sky, glass cards that glow in each app's brand colour |
 | `main.js` | Renders the cards and category filter, and draws the twinkling starfield (respects reduced motion) |
 | `fx.js`, `fx.css` | Motion layer: headline reveal, aurora, shooting stars, card tilt/glare, sliding filter pill, smooth filtering. Off with reduced motion or `?fx=off` |
+| `bg.js`, `bg.css` | Background scenes (Nebula shader, Orbits, Aurora, Synthwave, Calm) and the Background picker |
 | `live.js`, `live.css` | Interactive layer: search (`/`), quick jump (Ctrl/Cmd+K), Surprise me, icon strip, hover glow, scroll progress, back-to-top, animated stats |
 | `visits.js` | Anonymous visit counter shown in the footer |
 | `apps.js` | **The app catalogue.** Add an entry here to list a new app |

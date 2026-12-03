@@ -1,0 +1,53 @@
+/* Background scenes (bg.js) and the "Background" picker. */
+
+.bg-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0; transition: opacity .35s ease; }
+.bg-canvas.on { opacity: 1; }
+.bg-gl { image-rendering: auto; }
+
+/* The old CSS aurora blobs only show in Calm; every other scene paints its own sky. */
+html[data-scene]:not([data-scene="calm"]) .fx-aurora { display: none; }
+/* Keep text comfortable on top of brighter scenes. */
+html[data-scene="synthwave"] .card, html[data-scene="aurora"] .card { background: linear-gradient(160deg, rgba(14, 12, 40, .62), rgba(14, 12, 40, .38)); }
+html[data-scene="synthwave"] .lead, html[data-scene="aurora"] .lead { color: #c9cdee; }
+/* A soft dark halo keeps the headline readable over the brighter scenes. */
+html[data-scene="orbits"] header h1, html[data-scene="aurora"] header h1, html[data-scene="synthwave"] header h1 { filter: drop-shadow(0 2px 22px rgba(4, 3, 20, .85)); }
+html[data-scene="orbits"] header .lead, html[data-scene="aurora"] header .lead, html[data-scene="synthwave"] header .lead { text-shadow: 0 1px 14px rgba(4, 3, 20, .9); }
+
+/* ---- Picker ------------------------------------------------------------------ */
+.scene { position: fixed; z-index: 80; left: 18px; bottom: 18px; }
+.scene-btn { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: .85rem; color: var(--ink); background: rgba(14, 16, 36, .72);
+             border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; cursor: pointer; backdrop-filter: blur(12px); transition: border-color .2s, transform .2s; }
+.scene-btn:hover { border-color: rgba(255, 255, 255, .45); transform: translateY(-2px); }
+.scene-btn:focus-visible, .scene-menu [role="radio"]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.scene-name { font-weight: 700; }
+.scene-menu { position: absolute; left: 0; bottom: calc(100% + 10px); width: min(340px, calc(100vw - 36px)); padding: 8px; border-radius: 18px; background: #0e1024;
+              border: 1px solid var(--line); box-shadow: 0 24px 70px rgba(0, 0, 0, .6); animation: bg-pop .2s cubic-bezier(.2, .9, .3, 1.15); transform-origin: 0 100%; }
+.scene-menu[hidden] { display: none; }
+.scene-menu [role="radio"] { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: var(--ink); background: transparent;
+                              border: 1px solid transparent; border-radius: 12px; padding: 8px; cursor: pointer; }
+.scene-menu [role="radio"]:hover { background: rgba(255, 255, 255, .06); }
+.scene-menu [aria-checked="true"] { background: rgba(255, 255, 255, .09); border-color: var(--line); }
+.scene-menu strong { display: block; font-size: .92rem; }
+.scene-menu small { display: block; color: var(--muted); font-size: .74rem; line-height: 1.3; }
+.scene-hint { margin: 6px 8px 2px; font-size: .72rem; color: var(--muted); }
+.scene-hint kbd { font: inherit; border: 1px solid var(--line); border-radius: 5px; padding: 0 6px; }
+@keyframes bg-pop { from { opacity: 0; transform: translateY(8px) scale(.97); } }
+@media (max-width: 560px) { .scene-label { display: none; } .scene-btn { padding: 11px 13px; } }
+
+/* Little previews of each scene */
+.sw { flex: none; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line); }
+.sw-nebula { background: radial-gradient(circle at 30% 30%, #6d5dfc, transparent 55%), radial-gradient(circle at 70% 65%, #14b8a6, transparent 55%), radial-gradient(circle at 50% 90%, #d946ef, transparent 50%), #070814; }
+.sw-orbits { background: radial-gradient(circle, #ffd27a 0 7%, transparent 8%), repeating-radial-gradient(ellipse 100% 40% at 50% 50%, transparent 0 9px, rgba(170, 180, 255, .45) 9px 10px), #0b0b27; }
+.sw-aurora { background: linear-gradient(180deg, #03040d, #08102a 50%), #03040d; position: relative; overflow: hidden; }
+.sw-aurora::before { content: ""; position: absolute; inset: 10% -10% 35%; background: linear-gradient(100deg, transparent, #34d399 25%, #22d3ee 50%, #a78bfa 75%, transparent); filter: blur(7px); opacity: .85; }
+.sw-aurora::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 32%; background: #050912; clip-path: polygon(0 60%, 18% 20%, 38% 55%, 58% 10%, 80% 50%, 100% 25%, 100% 100%, 0 100%); }
+.sw-synthwave { background: radial-gradient(circle at 50% 52%, #ffe36b 0 22%, #ff5fa2 23% 34%, transparent 35%), linear-gradient(180deg, #2a0b52 0 55%, #190428 55%); position: relative; overflow: hidden; }
+.sw-synthwave::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 45%; background: repeating-linear-gradient(0deg, rgba(255, 70, 200, .7) 0 1px, transparent 1px 6px), repeating-linear-gradient(90deg, rgba(80, 220, 255, .45) 0 1px, transparent 1px 8px); }
+.sw-calm { background: radial-gradient(circle at 25% 30%, #fff 0 1px, transparent 2px), radial-gradient(circle at 70% 20%, #fff 0 1px, transparent 2px), radial-gradient(circle at 55% 70%, #fff 0 1px, transparent 2px), radial-gradient(circle at 40% 55%, rgba(109, 93, 252, .4), transparent 60%), #070814; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-canvas, .scene-btn, .scene-menu { transition: none !important; animation: none !important; }
+}
+
+/* The small pill under the headline gets a darker backing on the bright scenes. */
+html[data-scene="orbits"] .badge, html[data-scene="aurora"] .badge, html[data-scene="synthwave"] .badge { background: rgba(8, 6, 28, .62); color: #d6d9f2; }

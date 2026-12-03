@@ -4,6 +4,16 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.29.0] - 2026-12-03
+
+### Added
+- Five switchable background scenes (`bg.js`, `bg.css`): **Nebula** (a WebGL shader of living clouds that follows the cursor and glows in the colour of the app you hover), **Orbits** (planets in each category's colour circling a star, with an asteroid belt and comets), **Aurora** (northern-lights curtains over a mountain ridge), **Synthwave** (a neon sun and a rushing grid) and **Calm**. All react to the cursor and scroll.
+- A "Background" button (bottom-left) and the `B` key switch scenes; the choice is remembered on the device only. `?scene=orbits` (etc.) overrides it.
+- With reduced motion each scene renders as a still image. Hidden tabs pause, Nebula runs at half resolution and 30 fps, and if WebGL is unavailable Nebula falls back to Orbits.
+
+### Changed
+- Card version badges refreshed (for example Ascendant 1.11.0 to 1.15.1).
+
 ## [1.28.0] - 2026-12-03
 
 ### Added
@@ -181,7 +191,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.28.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.29.0...HEAD
+[1.29.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...v1.28.0
 [1.27.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...v1.27.0
 [1.26.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...v1.26.0
