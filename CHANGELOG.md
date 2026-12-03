@@ -4,6 +4,20 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.31.0] - 2026-12-04
+
+### Added
+- **Five more background scenes**, joining Nebula, Orbits, Aurora, Synthwave and Calm (ten animated scenes in all):
+  - **Constellation:** a drifting web of glowing nodes (some in the app category colours) that reaches for your cursor and scatters when you click.
+  - **Warp:** hyperspace streaks that speed up when you scroll or click.
+  - **Tides:** layered ocean waves with a shimmering reflection under a setting sun, a rising moon or a dawn sun.
+  - **Topo:** a GPU-drawn glowing contour map that slowly reshapes itself and ripples when you click.
+  - **Lava:** GPU metaballs that merge, split and chase your cursor.
+- Each has a new palette or layout on every refresh, joins the Shuffle rotation, and has a preview in the Background menu (which now scrolls). The GPU scenes share one WebGL context; if a shader cannot compile, that scene falls back to Orbits.
+
+### Changed
+- Card version badges refreshed (ResumeWrite 1.21.0 to 1.29.1, Ascendant 1.19.0 to 1.21.0).
+
 ## [1.30.0] - 2026-12-03
 
 ### Added
@@ -203,7 +217,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.30.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.31.0...HEAD
+[1.31.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.30.0...v1.31.0
 [1.30.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...v1.28.0

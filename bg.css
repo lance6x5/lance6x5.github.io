@@ -59,3 +59,20 @@ html[data-scene="orbits"] .badge, html[data-scene="aurora"] .badge, html[data-sc
              box-shadow: 0 0 22px var(--rc, #9aa7ff), inset 0 0 14px var(--rc, #9aa7ff); animation: bg-ripple 1.3s cubic-bezier(.1, .7, .3, 1) forwards; }
 @keyframes bg-ripple { to { transform: scale(34); opacity: 0; border-width: 1px; } }
 @media (prefers-reduced-motion: reduce) { .bg-ripple { display: none; } }
+
+/* ---- More scenes: picker previews, scrolling menu, readability ------------------------------------ */
+.scene-menu { max-height: min(74vh, 620px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.sw-constellation { background: radial-gradient(circle at 22% 30%, #cfe3ff 0 2px, transparent 3px), radial-gradient(circle at 70% 24%, #cfe3ff 0 2px, transparent 3px), radial-gradient(circle at 52% 60%, #9aa7ff 0 3px, transparent 4px),
+                    radial-gradient(circle at 28% 78%, #cfe3ff 0 2px, transparent 3px), radial-gradient(circle at 80% 72%, #cfe3ff 0 2px, transparent 3px),
+                    linear-gradient(28deg, transparent 47%, rgba(154, 167, 255, .55) 48% 50%, transparent 51%), linear-gradient(-34deg, transparent 47%, rgba(154, 167, 255, .45) 48% 50%, transparent 51%), #14123a; }
+.sw-warp { background: radial-gradient(circle, #050722 0 12%, transparent 40%), repeating-conic-gradient(from 8deg at 50% 50%, rgba(255, 255, 255, .85) 0 1.2deg, transparent 1.2deg 16deg), radial-gradient(circle, rgba(80, 100, 255, .5), transparent 70%), #050722; }
+.sw-tides { background: radial-gradient(circle at 70% 40%, #fff1c9 0 9%, transparent 10%), linear-gradient(180deg, #0b0f33, #5a2a7a 30%, #f08a6b 52%, #2a1450 52%, #07071c); position: relative; overflow: hidden; }
+.sw-tides::after { content: ""; position: absolute; left: -10%; right: -10%; bottom: 0; height: 46%; background: repeating-radial-gradient(ellipse 22px 9px at 50% 100%, rgba(120, 90, 190, .6) 0 2px, transparent 3px 11px); }
+.sw-topo { background: repeating-radial-gradient(ellipse 90% 70% at 38% 62%, transparent 0 5px, rgba(94, 224, 240, .75) 5px 6px), repeating-radial-gradient(ellipse 60% 90% at 78% 24%, transparent 0 6px, rgba(94, 224, 240, .4) 6px 7px), #04102a; }
+.sw-lava { background: radial-gradient(circle at 30% 65%, #ffd27a 0 8%, #ff5b9a 18%, transparent 36%), radial-gradient(circle at 66% 38%, #ffd27a 0 7%, #e8337a 17%, transparent 34%), radial-gradient(circle at 55% 72%, #ff8a5c 0 5%, transparent 22%), #1a0620; }
+
+/* Brighter scenes get the same dark cards and halo behind the headline as Aurora and Synthwave. */
+html:is([data-scene="tides"], [data-scene="lava"], [data-scene="topo"]) .card { background: linear-gradient(160deg, rgba(14, 12, 40, .62), rgba(14, 12, 40, .38)); }
+html:is([data-scene="tides"], [data-scene="lava"], [data-scene="topo"], [data-scene="warp"], [data-scene="constellation"]) header h1 { filter: drop-shadow(0 2px 22px rgba(4, 3, 20, .85)); }
+html:is([data-scene="tides"], [data-scene="lava"], [data-scene="topo"], [data-scene="warp"], [data-scene="constellation"]) header .lead { color: #c9cdee; text-shadow: 0 1px 14px rgba(4, 3, 20, .9); }
+html:is([data-scene="tides"], [data-scene="lava"], [data-scene="topo"], [data-scene="warp"], [data-scene="constellation"]) .badge { background: rgba(8, 6, 28, .62); color: #d6d9f2; }
