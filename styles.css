@@ -93,3 +93,7 @@ footer p { margin: 10px 0 0; max-width: 760px; }
               background: var(--glass); border: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fb-links a:hover { border-color: rgba(255, 255, 255, .45); }
 .fb-note { margin: 0; font-size: .78rem; color: var(--muted); }
+
+/* Anonymous visit count in the footer (hidden until a value arrives). */
+.visits::before { content: "· "; }
+.visits[hidden] { display: none; }

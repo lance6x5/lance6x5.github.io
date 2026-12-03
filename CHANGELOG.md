@@ -4,6 +4,12 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.26.0] - 2026-12-02
+
+### Added
+- Anonymous visit counter in the footer (`visits.js`, open-source Abacus): one count per browser session, respects Do Not Track and Global Privacy Control, sends no page data, fails silently. README Privacy section updated.
+- ResumeWrite (Work) and Ascendant (Learn) in the catalogue, the sitemap and the issue-form app dropdowns. Neither repo has issue forms yet, so their feedback comes here.
+
 ## [1.25.0] - 2026-12-01
 
 ### Added
@@ -160,7 +166,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...HEAD
+[1.26.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...v1.26.0
 [1.25.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...v1.25.0
 [1.24.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.23.0...v1.24.0
 [1.23.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.22.0...v1.23.0

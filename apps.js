@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.25.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.26.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -31,6 +31,9 @@ window.APPS = [
   { id: 'model-arena', name: 'Duelbench', icon: 'duelbench', color: '#be123c', cat: 'AI',
     tagline: 'Same prompt. Every model. You judge.',
     blurb: 'Send one prompt to 2–4 AI models side by side with your own keys: speed, tokens and cost per answer, blind voting, history. Plus a free AI cost calculator.' },
+  { id: 'resumewrite', name: 'ResumeWrite', icon: 'resumewrite', color: '#4f46e5', cat: 'Work', issuesHere: true,
+    tagline: 'Tailored, ATS-friendly resumes.',
+    blurb: 'Create resumes tailored to each role that pass applicant-tracking systems. Runs entirely in your browser.' },
   { id: 'status-report-coach', name: 'Statuscraft', icon: 'statuscraft', color: '#0f766e', cat: 'Work',
     tagline: 'Rough notes in. Clear status out.',
     blurb: 'Turn rough project notes into an outcome-first status report that pastes cleanly into Outlook, Teams and Excel. Use your own AI key, or copy the prompt.' },
@@ -49,6 +52,9 @@ window.APPS = [
   { id: 'chore-board', name: 'Chore Champs', icon: 'chore-champs', color: '#2f5bea', cat: 'Family',
     tagline: 'Little helpers, big wins.',
     blurb: 'A family chore and allowance board: kids earn points, a parent PIN approves completions and rewards.' },
+  { id: 'ascendant', name: 'Ascendant', icon: 'ascendant', color: '#1d2a44', cat: 'Learn', issuesHere: true,
+    tagline: "Lead before you're asked.",
+    blurb: 'Short, practical career-growth lessons: get noticed by senior leaders, communicate up, and grow your career.' },
   { id: 'orbit-sim', name: 'Gravitas', icon: 'gravitas', color: '#6d5dfc', cat: 'Learn',
     tagline: 'A gravity sandbox where every body attracts.',
     blurb: 'Fling planets, build orbits and learn how N-body physics simulations work, with the maths explained.' },

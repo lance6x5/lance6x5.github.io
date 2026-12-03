@@ -15,6 +15,7 @@ Plain static HTML, CSS and JS. There's no build step and no dependencies.
 | `index.html` | The page |
 | `styles.css` | "Constellation" theme: dark sky, glass cards that glow in each app's brand colour |
 | `main.js` | Renders the cards and category filter, and draws the twinkling starfield (respects reduced motion) |
+| `visits.js` | Anonymous visit counter shown in the footer |
 | `apps.js` | **The app catalogue.** Add an entry here to list a new app |
 | `icons/` | One SVG mark per app |
 | `404.html` | Not-found page linking back home |
@@ -41,7 +42,7 @@ Then open http://localhost:8000.
 
 ## Privacy
 
-The homepage makes no network requests beyond its own files: no analytics, no cookies, no third-party fonts.
+The homepage loads only its own files, plus one anonymous visit count via the open-source [Abacus](https://github.com/JasonLovesDoggo/abacus) counter (`visits.js`): one count per browser session, nothing counted when Do Not Track or Global Privacy Control is on, no cookies, no page data sent. The request reveals your IP address to the counter service like any web request; the count is approximate (includes bots) and public. No third-party fonts or other analytics.
 
 ## License
 

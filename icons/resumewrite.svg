@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ResumeWrite">
+  <!-- ResumeWrite mark (from the app's favicon) -->
+  <defs><linearGradient id="rw-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+  <rect width="32" height="32" rx="8" fill="url(#rw-g)"/>
+  <path d="M10 9h9l4 4v10H10z" fill="#fff" opacity=".95"/>
+  <path d="M13 17h7M13 20h5" stroke="#4f46e5" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
