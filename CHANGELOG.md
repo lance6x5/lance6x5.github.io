@@ -4,6 +4,15 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-12-03
+
+### Added
+- Instant search across all apps (press `/`), with a "suggest it as a new app" shortcut when nothing matches. `?q=` pre-fills it.
+- Quick jump palette (Ctrl/Cmd + K): fuzzy-find any app, arrow keys to move, Enter to open, Ctrl/Cmd + Enter for a new tab.
+- "Surprise me": a slot-machine shuffle across the cards that lands on a random app.
+- A scrolling strip of every app icon (pauses on hover), a background glow that takes the hovered card's colour, a scroll progress bar, a back-to-top button, and stats that count up on scroll.
+- Search, quick jump and Surprise me work with reduced motion on; only the decorative movement is turned off.
+
 ## [1.27.0] - 2026-12-02
 
 ### Added
@@ -172,7 +181,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.28.0...HEAD
+[1.28.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...v1.28.0
 [1.27.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...v1.27.0
 [1.26.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...v1.26.0
 [1.25.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...v1.25.0

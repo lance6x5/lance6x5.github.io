@@ -10,13 +10,18 @@
 
   // Each app's current version, kept up to date by .github/workflows/versions.yml.
   let versions = {};
+  let query = ''; // search text (set by live.js through window.Home)
+  const matches = (a) => !query || query.split(/\s+/).every((t) =>
+    `${a.name} ${a.tagline} ${a.blurb} ${a.cat} ${a.id}`.toLowerCase().includes(t));
   const verBadge = (a) => versions[a.id] ? `<span class="ver" title="${esc(a.name)} version ${esc(versions[a.id])}">v${esc(versions[a.id])}</span>` : '';
 
   const cats = ['All', ...new Set(APPS.map((a) => a.cat))];
   nav.innerHTML = cats.map((c) => `<button type="button" aria-pressed="false">${esc(c)}</button>`).join('');
 
   function render(cat) {
-    grid.innerHTML = APPS.filter((a) => cat === 'All' || a.cat === cat).map((a) => `
+    if (query) cat = 'All'; // searching looks across every category
+    const list = APPS.filter((a) => (cat === 'All' || a.cat === cat) && matches(a));
+    grid.innerHTML = (list.length ? '' : emptyState()) + list.map((a) => `
       <article class="card" style="--c:${esc(a.color)}">
         <div class="top">
           <img src="icons/${esc(a.icon.includes('.') ? a.icon : a.icon + '.svg')}" alt="" width="56" height="56" />
@@ -29,6 +34,10 @@
     bindFeedback();
     nav.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === cat)));
   }
+  function emptyState() {
+    return `<div class="empty"><p>No app matches “${esc(query)}” yet.</p><a href="https://github.com/${SITE.owner}/lance6x5.github.io/issues/new?template=app_idea.yml" target="_blank" rel="noopener">💡 Suggest it as a new app</a></div>`;
+  }
+
   // --- Feedback card: compact tile at the end of the grid ------------------
   // Bug / feature links point at the chosen app's own repo; idea + question go to this repo.
   const HOME = { id: 'lance6x5.github.io', name: 'Homepage / not sure' };
@@ -76,6 +85,13 @@
 
   nav.addEventListener('click', (e) => { if (e.target.matches('button')) render(e.target.textContent); });
   render('All');
+  // Small API for live.js (search, quick jump, surprise me).
+  const currentCat = () => (nav.querySelector('[aria-pressed="true"]') || {}).textContent || 'All';
+  window.Home = {
+    current: currentCat,
+    go: (cat) => render(cat),
+    setQuery(q) { query = String(q || '').trim().toLowerCase(); render(currentCat()); return APPS.filter(matches).length; },
+  };
   fetch('versions.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((v) => {
     if (!v || !v.apps) return;
     versions = v.apps;
