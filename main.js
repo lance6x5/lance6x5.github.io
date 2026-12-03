@@ -29,7 +29,7 @@
         </div>
         <p class="tag">${esc(a.tagline)}</p>
         <p class="blurb">${esc(a.blurb)}</p>
-        <div class="links"><span class="open" aria-hidden="true">Open app →</span><a href="${repoUrl(a)}">Source<span class="sr"> code for ${esc(a.name)}</span></a></div>
+        <div class="links"><span class="open" aria-hidden="true">Open app →</span></div>
       </article>`).join('') + feedbackCard();
     bindFeedback();
     nav.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.textContent === cat)));
