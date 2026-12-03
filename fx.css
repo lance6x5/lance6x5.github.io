@@ -1,0 +1,67 @@
+/* Motion layer for the homepage (fx.js). Everything here is decorative: the page works
+   and looks complete without it, and prefers-reduced-motion turns it all off. */
+
+/* ---- Aurora nebula behind the hero -------------------------------------------- */
+.fx-aurora { position: fixed; inset: -20vmax; z-index: 0; pointer-events: none; filter: blur(60px); opacity: .55;
+             transform: translate3d(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -18px), 0); transition: transform .6s ease-out; }
+.fx-aurora i { position: absolute; width: 46vmax; height: 46vmax; border-radius: 50%; mix-blend-mode: screen; }
+.fx-aurora i:nth-child(1) { left: 18%; top: 4%;  background: radial-gradient(circle, #6d5dfc 0%, transparent 62%); animation: fx-drift1 26s ease-in-out infinite alternate; }
+.fx-aurora i:nth-child(2) { left: 52%; top: 12%; background: radial-gradient(circle, #14b8a6 0%, transparent 60%); animation: fx-drift2 32s ease-in-out infinite alternate; }
+.fx-aurora i:nth-child(3) { left: 34%; top: 38%; background: radial-gradient(circle, #d946ef 0%, transparent 58%); animation: fx-drift3 38s ease-in-out infinite alternate; opacity: .7; }
+@keyframes fx-drift1 { to { transform: translate(12vmax, 8vmax) scale(1.15); } }
+@keyframes fx-drift2 { to { transform: translate(-14vmax, 10vmax) scale(.9); } }
+@keyframes fx-drift3 { to { transform: translate(8vmax, -12vmax) scale(1.2); } }
+
+/* ---- Shooting stars + cursor glow canvas ------------------------------------ */
+canvas.fx-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+/* ---- Headline: words rise in through a blur ---------------------------------- */
+.fx-word { display: inline-block; opacity: 0; transform: translateY(.45em); filter: blur(10px);
+           animation: fx-rise .9s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(var(--i) * 90ms + 150ms);
+           /* keep the gradient text effect on each word */
+           background: inherit; -webkit-background-clip: text; background-clip: text; }
+@keyframes fx-rise { to { opacity: 1; transform: none; filter: none; } }
+.fx-fade { opacity: 0; animation: fx-fadein .9s ease forwards; animation-delay: var(--d, .6s); }
+@keyframes fx-fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ---- Cards: staggered entrance, 3D tilt, glare, animated border --------------- */
+.fx-on .grid { perspective: 1100px; }
+.fx-on .card { opacity: 0; transform: translateY(26px) scale(.97); filter: blur(4px);
+               transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1), filter .7s ease, border-color .25s, box-shadow .25s;
+               transition-delay: calc(var(--n, 0) * 45ms); }
+.fx-on .card.fx-in { opacity: 1; transform: none; filter: none; }
+.fx-on .card.fx-in.fx-tilting { transition: transform .12s ease-out, border-color .25s, box-shadow .25s; transition-delay: 0s;
+                                transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0) scale(1.02); }
+/* glare that follows the pointer */
+.fx-on .card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+                      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, .16), transparent 45%); }
+.fx-on .card.fx-tilting::after { opacity: 1; }
+/* glowing border that sweeps around on hover (needs @property support; harmless otherwise) */
+@property --fx-angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+.fx-on .card .fx-ring { position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none; opacity: 0; transition: opacity .3s;
+                        background: conic-gradient(from var(--fx-angle), transparent 0 55%, var(--c) 70%, #fff 75%, var(--c) 80%, transparent 95%);
+                        -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.fx-on .card:hover .fx-ring, .fx-on .card:focus-within .fx-ring { opacity: 1; animation: fx-spin 3s linear infinite; }
+@keyframes fx-spin { to { --fx-angle: 360deg; } }
+.fx-on .card:hover .top img { animation: fx-bob 2.4s ease-in-out infinite; }
+@keyframes fx-bob { 50% { transform: translateY(-4px) rotate(-3deg); } }
+
+/* ---- Filters: sliding pill --------------------------------------------------- */
+.fx-on .filters { position: relative; }
+.fx-pill { position: absolute; left: 0; top: 0; z-index: 0; border-radius: 999px; background: #fff; pointer-events: none;
+           transition: transform .45s cubic-bezier(.3, 1.4, .4, 1), width .45s cubic-bezier(.3, 1.4, .4, 1), height .3s; }
+.fx-on .filters button { position: relative; z-index: 1; transition: color .3s; }
+.fx-on .filters button[aria-pressed="true"] { background: transparent; }
+
+/* ---- Filter changes: smooth reshuffle via View Transitions --------------------- */
+::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+
+/* ---- Turn everything off for reduced motion ---------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .fx-aurora, canvas.fx-sky, .fx-pill { display: none !important; }
+  .fx-word, .fx-fade { animation: none !important; opacity: 1 !important; transform: none !important; filter: none !important; }
+  .fx-on .card { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+  .fx-on .card .fx-ring, .fx-on .card::after { display: none !important; }
+  ::view-transition-group(*) { animation: none !important; }
+}

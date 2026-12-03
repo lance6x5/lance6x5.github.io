@@ -4,6 +4,12 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.27.0] - 2026-12-02
+
+### Added
+- Motion layer (`fx.js`, `fx.css`): the headline rises in word by word, drifting aurora light with gentle pointer parallax, shooting stars and a soft cursor glow, the app count counts up, cards float in as you scroll and tilt in 3D with a pointer-following glare and a glowing animated border, a sliding filter pill, and smooth card reshuffles when filtering (View Transitions).
+- All of it is off with prefers-reduced-motion, pauses in background tabs, skips pointer effects on touch devices, and can be disabled with `?fx=off`.
+
 ## [1.26.0] - 2026-12-02
 
 ### Added
@@ -166,7 +172,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...HEAD
+[1.27.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...v1.27.0
 [1.26.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.25.0...v1.26.0
 [1.25.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.24.0...v1.25.0
 [1.24.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.23.0...v1.24.0
