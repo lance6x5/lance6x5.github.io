@@ -67,21 +67,32 @@
   const countEl = document.getElementById('count');
   if (countEl) {
     const target = Number(countEl.textContent) || 0;
-    const t0 = performance.now() + 500;
-    const tick = (t) => {
-      const k = Math.min(1, Math.max(0, (t - t0) / 1200));
-      countEl.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
-      if (k < 1) requestAnimationFrame(tick);
+    const run = () => {
+      const t0 = performance.now() + 500;
+      const tick = (t) => {
+        const k = Math.min(1, Math.max(0, (t - t0) / 1200));
+        countEl.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
     };
     countEl.textContent = '0';
-    requestAnimationFrame(tick);
+    // Wait for the loading intro (intro.js) to open before counting.
+    if (document.documentElement.classList.contains('intro-lock')) addEventListener('intro-done', run, { once: true }); else run();
   }
 
   // ---- Cards: staggered entrance, tilt + glare, glowing ring --------------------
   const grid = document.getElementById('apps');
+  const held = new Set(); // cards that scrolled into view while the loading intro was still up
   const io = new IntersectionObserver((entries) => {
-    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('fx-in'); io.unobserve(e.target); }
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      io.unobserve(e.target);
+      if (document.documentElement.classList.contains('intro-lock')) held.add(e.target); else e.target.classList.add('fx-in');
+    }
   }, { rootMargin: '0px 0px -8% 0px' });
+  // ...and float in, staggered, as the curtain opens.
+  addEventListener('intro-done', () => { held.forEach((c) => c.classList.add('fx-in')); held.clear(); }, { once: true });
   const enhance = () => {
     let n = 0;
     grid.querySelectorAll('.card').forEach((card) => {

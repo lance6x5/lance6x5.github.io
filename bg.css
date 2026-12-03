@@ -51,3 +51,11 @@ html[data-scene="orbits"] header .lead, html[data-scene="aurora"] header .lead, 
 
 /* The small pill under the headline gets a darker backing on the bright scenes. */
 html[data-scene="orbits"] .badge, html[data-scene="aurora"] .badge, html[data-scene="synthwave"] .badge { background: rgba(8, 6, 28, .62); color: #d6d9f2; }
+
+/* ---- Shuffle swatch, click ripples ---------------------------------------------------------- */
+.sw-shuffle { background: conic-gradient(from 20deg, #6d5dfc, #14b8a6, #ffd27a, #ff5fa2, #6d5dfc); position: relative; }
+.sw-shuffle::after { content: "\1F500"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 1.3rem; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, .6)); }
+.bg-ripple { position: fixed; z-index: 0; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; border: 2px solid var(--rc, #9aa7ff); pointer-events: none; opacity: .85;
+             box-shadow: 0 0 22px var(--rc, #9aa7ff), inset 0 0 14px var(--rc, #9aa7ff); animation: bg-ripple 1.3s cubic-bezier(.1, .7, .3, 1) forwards; }
+@keyframes bg-ripple { to { transform: scale(34); opacity: 0; border-width: 1px; } }
+@media (prefers-reduced-motion: reduce) { .bg-ripple { display: none; } }

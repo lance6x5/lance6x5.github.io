@@ -4,6 +4,18 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.30.0] - 2026-12-03
+
+### Added
+- **Loading intro** (`intro.js`, `intro.css`): the Ag tile pops in with planets orbiting it, the wordmark spreads, a progress bar fills while the page really loads, then a two-part curtain opens on the page. The headline, app count and cards start as it opens, and the background scene blooms in. Click, tap or press any key to skip. Off with reduced motion or `?intro=off`.
+- **A different background on every refresh.** "Shuffle" is now the default: each visit picks a different scene than last time (never the same twice in a row) and a new palette and layout inside it: five Nebula palettes, three suns for Orbits (and either side of the page), four Aurora colour sets, three Synthwave skies.
+- The Background menu has a Shuffle option. Picking a scene pins it; picking Shuffle goes back. `B` now peeks at the next scene for this visit only.
+- **More dynamic backgrounds:** clicking empty space sends a ripple through every scene and a real shockwave through the Nebula; the view drifts gently on its own when there is no pointer (touch, or an idle mouse), and eases toward the cursor otherwise.
+
+### Changed
+- The share-preview text no longer says "Forty-one" apps.
+- Card version badges refreshed.
+
 ## [1.29.0] - 2026-12-03
 
 ### Added
@@ -191,7 +203,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.29.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.30.0...HEAD
+[1.30.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.27.0...v1.28.0
 [1.27.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.26.0...v1.27.0
