@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.33.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.34.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -118,6 +118,30 @@ window.APPS = [
   { id: 'habit-tracker', name: 'Daystack', icon: 'daystack', color: '#7c3aed', cat: 'Life',
     tagline: 'Stack good days.',
     blurb: 'One-tap habit tracking with streaks, earned freeze days, year heatmaps and a weekly review. Yes/no, count and timed habits. No account, works offline.' },
+  { id: 'keyhollow', name: 'Keyhollow', icon: 'keyhollow', color: '#1f6f5c', cat: 'Tools', issuesHere: true,
+    tagline: 'Strong passwords, made in your browser.',
+    blurb: 'Generate random passwords and passphrases with honest strength estimates. Nothing is stored or sent, and the clipboard clears itself after 30 seconds.' },
+  { id: 'sigil', name: 'Sigil', icon: 'sigil', color: '#7a3e9d', cat: 'Tools', issuesHere: true,
+    tagline: 'Check the file. Trust the hash.',
+    blurb: 'Compute SHA-256, SHA-512 and other hashes for files or text, and verify whole checksum files, all on your device.' },
+  { id: 'handshake', name: 'Handshake', icon: 'handshake', color: '#2a5fa8', cat: 'Tools', issuesHere: true,
+    tagline: 'See what your Bluetooth and USB devices are.',
+    blurb: 'Inspect the Bluetooth and USB devices you choose: services, battery level and IDs. The page sees only what you pick, and nothing leaves your device.' },
+  { id: 'cadence', name: 'Cadence', icon: 'cadence', color: '#c2410c', cat: 'Work', issuesHere: true,
+    tagline: 'Is your connection good enough?',
+    blurb: 'Measure latency, jitter and download speed, with plain-language verdicts for calls, streaming and work. Nothing is sent to a third party.' },
+  { id: 'meridian', name: 'Meridian', icon: 'meridian', color: '#0e7490', cat: 'Work', issuesHere: true,
+    tagline: 'Find the hour that works everywhere.',
+    blurb: 'Plan meetings across time zones with working hours and daylight-saving changes handled, then share an invite or add it to your calendar.' },
+  { id: 'hueforge', name: 'Hueforge', icon: 'hueforge', color: '#be185d', cat: 'Creative', issuesHere: true,
+    tagline: 'Build palettes that are readable for everyone.',
+    blurb: 'Build colour palettes, check WCAG and APCA contrast, preview colour blindness and export CSS, Tailwind or Sass tokens.' },
+  { id: 'patternsmith', name: 'Patternsmith', icon: 'patternsmith', color: '#854d0e', cat: 'Tools', issuesHere: true,
+    tagline: 'Test regular expressions and JSON with live feedback.',
+    blurb: 'Live regex matches with explanations, safe timeouts for risky patterns, and a JSON formatter, validator and path query, all on your device.' },
+  { id: 'reshape', name: 'Reshape', icon: 'reshape', color: '#15803d', cat: 'Creative', issuesHere: true,
+    tagline: 'Shrink, convert and turn images into PDFs.',
+    blurb: 'Compress, convert, resize, crop and rotate images, batch them into a ZIP, or make a PDF from them. Nothing is uploaded.' },
   { id: 'wayfare', name: 'Wayfare', icon: 'wayfare', color: '#0A6F64', cat: 'Work', issuesHere: true,
     tagline: 'Every mile, logged and ready for tax time.',
     blurb: 'A mileage log for business, medical, charity and moving trips, with yearly totals and a tax-ready CSV. Your trips never leave the device.' },

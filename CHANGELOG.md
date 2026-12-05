@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.34.0] - 2026-12-05
+
+### Added
+- Eight browser tools: Keyhollow (passwords), Sigil (hashes), Handshake (Bluetooth and USB inspector), Patternsmith (regex and JSON), Reshape (images and PDFs) under Tools; Cadence (connection tests) and Meridian (time zone planner) under Work; Hueforge (palettes and contrast) under Creative. Each has a card icon, sitemap entry, footer link and trademark entry, and works on the device.
+
 ## [1.33.0] - 2026-12-05
 
 ### Added
@@ -227,7 +232,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.33.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.34.0...HEAD
+[1.34.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.33.0...v1.34.0
 [1.33.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.32.0...v1.33.0
 [1.32.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.31.0...v1.32.0
 [1.31.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.30.0...v1.31.0
