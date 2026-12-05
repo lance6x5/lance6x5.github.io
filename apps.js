@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.32.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.33.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -118,6 +118,24 @@ window.APPS = [
   { id: 'habit-tracker', name: 'Daystack', icon: 'daystack', color: '#7c3aed', cat: 'Life',
     tagline: 'Stack good days.',
     blurb: 'One-tap habit tracking with streaks, earned freeze days, year heatmaps and a weekly review. Yes/no, count and timed habits. No account, works offline.' },
+  { id: 'wayfare', name: 'Wayfare', icon: 'wayfare', color: '#0A6F64', cat: 'Work', issuesHere: true,
+    tagline: 'Every mile, logged and ready for tax time.',
+    blurb: 'A mileage log for business, medical, charity and moving trips, with yearly totals and a tax-ready CSV. Your trips never leave the device.' },
+  { id: 'ledgerlight', name: 'Ledgerlight', icon: 'ledgerlight', color: '#0E7C66', cat: 'Work', issuesHere: true,
+    tagline: 'Scan the receipt. Keep the proof.',
+    blurb: 'Read receipts on your device with built-in OCR, confirm the merchant, date and total, and export an expense report with the receipt images.' },
+  { id: 'evenly', name: 'Evenly', icon: 'evenly', color: '#5a48d6', cat: 'Life', issuesHere: true,
+    tagline: 'Split it fairly. Settle it fast.',
+    blurb: 'Split group expenses with equal, exact, percentage or share splits, then see the fewest payments needed to settle up. No account needed.' },
+  { id: 'stillpoint', name: 'Stillpoint', icon: 'stillpoint', color: '#5b4bd6', cat: 'Life', issuesHere: true,
+    tagline: 'One focused session at a time.',
+    blurb: 'A calm focus timer with work and break sessions, a task list, streaks and an ambient ring. Works offline, keeps everything on your device.' },
+  { id: 'sunset', name: 'Sunset', icon: 'sunset', color: '#B83A22', cat: 'Life', issuesHere: true,
+    tagline: 'Know what you really pay each month.',
+    blurb: 'Track subscriptions, see the true monthly and yearly cost, catch renewals and free-trial endings, and cancel with a clear checklist.' },
+  { id: 'dosewise', name: 'Dosewise', icon: 'dosewise', color: '#22705f', cat: 'Life', issuesHere: true,
+    tagline: 'Your doses, remembered and recorded.',
+    blurb: 'Medication reminders and a private dose log, with a printable summary for your prescriber or pharmacist. Not medical advice; it stays on your device.' },
   { id: 'zenith', name: 'Zenith', icon: 'zenith', color: '#3987e5', cat: 'Fitness', issuesHere: true,
     tagline: 'Zero to Zenith.',
     blurb: 'A 2-year calisthenics program from your first push-up to front levers, with adaptive progression, a hands-free player and animated demos. Profiles for a shared screen.' },

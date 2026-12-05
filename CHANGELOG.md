@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.33.0] - 2026-12-05
+
+### Added
+- Six new apps: Wayfare (mileage log) and Ledgerlight (receipt scanner) under Work; Evenly (split expenses), Stillpoint (focus timer), Sunset (subscription tracker) and Dosewise (medication reminders) under Life. Each has its own card icon, sitemap entry, footer link and trademark entry, and works on the device.
+
 ## [1.32.0] - 2026-12-04
 
 ### Changed
@@ -222,7 +227,8 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 - Silverlight DevTech mark, copyright, license and trademark notice in the footer.
 - 404 page, PolyForm Noncommercial 1.0.0 license.
 
-[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.32.0...HEAD
+[Unreleased]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.33.0...HEAD
+[1.33.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.32.0...v1.33.0
 [1.32.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.31.0...v1.32.0
 [1.31.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.30.0...v1.31.0
 [1.30.0]: https://github.com/lance6x5/lance6x5.github.io/compare/v1.29.0...v1.30.0
