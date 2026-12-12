@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Gable mark: a gable roof over a house with one window -->
+  <rect width="512" height="512" rx="112" fill="#1e2a30"/>
+  <path d="M96 252 256 120l160 132" fill="none" stroke="#ee8a63" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M142 222v178h228V222" fill="none" stroke="#f3ead8" stroke-width="26" stroke-linejoin="round"/>
+  <rect x="222" y="262" width="68" height="68" fill="none" stroke="#f3ead8" stroke-width="22"/>
+</svg>

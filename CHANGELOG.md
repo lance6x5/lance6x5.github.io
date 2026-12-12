@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.35.0] - 2026-12-12
+
+### Added
+- Gable, a home-maintenance planner under Home: describe your house once and it builds a 12-month plan sized to your roof, gutters and windows, with checklists, trackers and smart suggestions. It has a card icon, sitemap entry, footer link and trademark entry, and works on the device.
+
 ## [1.34.0] - 2026-12-05
 
 ### Added
