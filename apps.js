@@ -1,7 +1,7 @@
 // App catalogue for the homepage. Add a new app here and it appears on the page.
 // id = GitHub repo name (also the Pages path), icon = file in icons/ (.svg assumed unless an extension is given), color = brand colour.
 // issuesHere: true = the app's repo has no issue forms, so feedback goes to this homepage repo instead.
-window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.36.0' };
+window.SITE = { owner: 'lance6x5', studio: 'Silverlight DevTech', version: '1.37.0' };
 
 window.APPS = [
   { id: 'pto-planner', name: 'Bridgewise', icon: 'bridgewise', color: '#0f766e', cat: 'Work',
@@ -45,7 +45,7 @@ window.APPS = [
     blurb: 'A house ledger for recurring home maintenance, room by room and season by season: it rings when jobs are due, lets you put them off, prints a checklist and exports schedules to your calendar.' },
   { id: 'gable', name: 'Gable', icon: 'gable', color: '#c4532c', cat: 'Home',
     tagline: 'A step ahead of your house.',
-    blurb: 'Tell it about your home and it builds a 12-month maintenance plan: what to do each month and why, sized to your roof, gutters and windows, with checklists, trackers and smart suggestions.' },
+    blurb: 'Tell it about your home and it builds a 12-month maintenance plan: what to do each month and why, sized to your roof, gutters and windows, with checklists, trackers and smart suggestions. Optional address suggestions fill in your climate.' },
   { id: 'road-trip-packer', name: 'Trunkful', icon: 'trunkful', color: '#ea580c', cat: 'Family',
     tagline: 'Every bag, every traveler, one checklist.',
     blurb: 'Packing lists from trip templates with a suitcase compartment per traveler, a countdown to leaving day and "Pack it again" for the next trip. Shareable by link with no account.' },

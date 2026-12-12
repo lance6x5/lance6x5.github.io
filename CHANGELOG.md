@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.37.0] - 2026-12-12
+
+### Changed
+- Gable's card mentions its new optional address suggestions, which fill in your climate from the address you pick.
+
 ## [1.36.0] - 2026-12-12
 
 ### Changed
