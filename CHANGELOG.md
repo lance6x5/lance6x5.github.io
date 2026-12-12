@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.36.0] - 2026-12-12
+
+### Changed
+- Refreshed the app cards so each one describes the app as it is today: the new designs (boarding passes, a taxi meter, a transit map, seed packets, a tarot table and more), new features such as undo, copy and print options, and the Design switch in Mindspark, Zenith, Aurora and Lazarus7. Ascendant lists its five looks, Yearglow has its new scrapbook tagline, and the Aurora card, footer link, trademark notes and issue forms now use the app's own name, Aurora.
+
 ## [1.35.0] - 2026-12-12
 
 ### Added
