@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.39.0] - 2026-12-18
+
+### Changed
+- Twinkle Trail's card describes the redesigned app with the real Minnesota listings, route builder and report flows, and no longer says demo.
+
 ## [1.38.0] - 2026-12-18
 
 ### Added
