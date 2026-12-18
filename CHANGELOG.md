@@ -4,6 +4,11 @@ All notable changes to the Silverlight DevTech homepage. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.38.0] - 2026-12-18
+
+### Added
+- Twinkle Trail (Family): a finder and checklist for holiday light shows. Published as a demo preview while the real Minnesota listings are collected. Has its own card icon, sitemap entry, footer link and trademark entry, and works on the device.
+
 ## [1.37.0] - 2026-12-12
 
 ### Changed
